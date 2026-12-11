@@ -43,8 +43,18 @@ export const DEVELOPMENT_PRACTICES: DevelopmentPractice[] = [
   },
 ];
 
-export const CONTACT_CHANNELS = [
+export type ContactChannel = {
+  label: string;
+  value: string;
+  href?: string;
+};
+
+export const CONTACT_CHANNELS: ContactChannel[] = [
   { label: 'Correspondence', value: 'Unavailable' },
-  { label: 'Social profiles', value: 'Unavailable' },
-  { label: 'External destinations', value: 'Unavailable' },
-] as const;
+  {
+    label: 'GitHub',
+    value: 'github.com/luciferizzzz',
+    href: 'https://github.com/luciferizzzz',
+  },
+  { label: 'Other channels', value: 'Pending publication' },
+];

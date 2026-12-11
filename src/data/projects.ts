@@ -52,7 +52,7 @@ export const PROJECTS: Project[] = [
     logoWidth: 760,
     logoHeight: 704,
     logoAlt: 'Astra logo',
-    externalUrl: null,
+    externalUrl: 'https://github.com/luciferizzzz/Astra',
     layout: 'feature',
     record: [
       { label: 'Status', value: 'Developed' },
@@ -74,7 +74,7 @@ export const PROJECTS: Project[] = [
       tone: 'developed',
     },
     logoPath: null,
-    externalUrl: null,
+    externalUrl: 'https://github.com/luciferizzzz/Nova',
     layout: 'split',
     record: [
       { label: 'Status', value: 'Developed' },
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
       tone: 'hold',
     },
     logoPath: null,
-    externalUrl: null,
+    externalUrl: 'https://github.com/luciferizzzz/AEGIS',
     layout: 'quiet',
     record: [
       { label: 'Status', value: 'On Hold / Under Redesign' },

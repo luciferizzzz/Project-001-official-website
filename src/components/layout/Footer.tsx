@@ -81,6 +81,14 @@ export default function Footer() {
         <div className="site-footer__bottom">
           <p>© {year} Project 001</p>
           <p className="site-footer__note">Independent technology collective</p>
+          <a
+            className="site-footer__github"
+            href="https://github.com/luciferizzzz"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
           <a className="site-footer__back" href="#top">
             Back to top
             <ArrowUp size={13} strokeWidth={1.75} aria-hidden="true" />

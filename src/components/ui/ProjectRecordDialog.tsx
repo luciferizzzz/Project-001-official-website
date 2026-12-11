@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { MouseEvent } from 'react';
-import { X } from 'lucide-react';
+import { ArrowUpRight, X } from 'lucide-react';
 import type { Project } from '../../data/projects';
 import StatusBadge from './StatusBadge';
 import './ProjectRecordDialog.css';
@@ -107,6 +107,18 @@ export default function ProjectRecordDialog({
 
           {project.note ? (
             <p className="project-dialog__note">{project.note}</p>
+          ) : null}
+
+          {project.externalUrl ? (
+            <a
+              className="project-dialog__link"
+              href={project.externalUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>View on GitHub</span>
+              <ArrowUpRight size={14} strokeWidth={1.75} aria-hidden="true" />
+            </a>
           ) : null}
 
           <p className="project-dialog__footnote">

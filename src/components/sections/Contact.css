@@ -114,6 +114,29 @@
   text-transform: uppercase;
 }
 
+.contact__channel-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  color: var(--burgundy);
+  text-decoration: underline;
+  text-decoration-color: rgba(112, 28, 44, 0.35);
+  text-underline-offset: 3px;
+  transition:
+    color 0.2s var(--ease-soft),
+    text-decoration-color 0.2s var(--ease-soft);
+}
+
+.contact__channel-link:hover {
+  color: #57202b;
+  text-decoration-color: currentColor;
+}
+
+.contact__channel-link:focus-visible {
+  outline: 2px solid var(--burgundy);
+  outline-offset: 3px;
+}
+
 .contact__panel-note {
   max-width: 26rem;
   margin-top: 1.2rem;

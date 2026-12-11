@@ -17,9 +17,8 @@ export default function Contact() {
           </h2>
 
           <p className="contact__lede">
-            Project 001 does not yet publish official contact details. This
-            section is reserved for verified addresses and destinations once
-            they are confirmed.
+            Project 001 publishes only verified contact destinations. Additional
+            channels will be listed here when they are officially confirmed.
           </p>
 
           <p className="contact__note">
@@ -39,19 +38,32 @@ export default function Contact() {
           />
 
           <p className="contact__panel-label">Communication status</p>
-          <p className="contact__panel-value">Pending publication</p>
+          <p className="contact__panel-value">Partially published</p>
 
           <dl className="contact__channels">
             {CONTACT_CHANNELS.map((channel) => (
               <div className="contact__channel" key={channel.label}>
                 <dt>{channel.label}</dt>
-                <dd>{channel.value}</dd>
+                <dd>
+                  {channel.href ? (
+                    <a
+                      className="contact__channel-link"
+                      href={channel.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {channel.value}
+                    </a>
+                  ) : (
+                    channel.value
+                  )}
+                </dd>
               </div>
             ))}
           </dl>
 
           <p className="contact__panel-note">
-            Channels will be listed only after they are officially confirmed.
+            Only officially confirmed channels are listed.
           </p>
         </div>
       </div>

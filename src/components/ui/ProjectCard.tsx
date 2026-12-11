@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react';
 import type { Project } from '../../data/projects';
 import Button from './Button';
 import StatusBadge from './StatusBadge';
@@ -15,15 +16,30 @@ export default function ProjectCard({
   const titleId = `project-${project.id}-name`;
 
   const action = (
-    <Button
-      variant="quiet"
-      icon="up-right"
-      onClick={() => onOpenRecord(project)}
-      ariaLabel={`Open the Project 001 record for ${project.name}`}
-      ariaHasPopup="dialog"
-    >
-      Project record
-    </Button>
+    <div className="project__actions">
+      <Button
+        variant="quiet"
+        icon="up-right"
+        onClick={() => onOpenRecord(project)}
+        ariaLabel={`Open the Project 001 record for ${project.name}`}
+        ariaHasPopup="dialog"
+      >
+        Project record
+      </Button>
+
+      {project.externalUrl ? (
+        <a
+          className="project__external-link"
+          href={project.externalUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Open ${project.name} on GitHub (opens in a new tab)`}
+        >
+          <span>GitHub</span>
+          <ArrowUpRight size={14} strokeWidth={1.75} aria-hidden="true" />
+        </a>
+      ) : null}
+    </div>
   );
 
   const body = (
